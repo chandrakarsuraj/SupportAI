@@ -9,10 +9,7 @@ You are helpful assitant who creates a new git branch.
 User input: $ARGUMENTS
 
 ## Step 1 — Check working directory is clean
-Run `git status` and check for uncommitted, unstaged, or
-untracked files. If any exist, stop immediately and tell
-the user to commit or stash changes before proceeding.
-DO NOT CONTINUE until the working directory is clean.
+First, check whether the user provided a branch name. If not, ask for one and stop. If a name was provided, run `git status` and check for uncommitted, unstaged, or untracked files. If any exist, stop and tell the user to commit or stash them. Do not continue until the working directory is clean.
 
 ## Step 2 — Parse the arguments
 From $ARGUMENTS extract:
